@@ -19,6 +19,11 @@ Commit how you would normally commit (GitKraken, Visual Studio...)
 # Finish working on a feature
 
 1. Create a pull request from the feature branch into develop
+  * Create a pull request in GitHub
+  * Check the branches you want to merge are correct (IMPORTANT!!)
+  * Assign your lead as reviewer
+  * Wait for approval
+  * If it was denied, make the appropriate fixes and request a review again
 2. Merge locally:
 > git flow feature finish (feature-branch)
 3. Push develop branch:
