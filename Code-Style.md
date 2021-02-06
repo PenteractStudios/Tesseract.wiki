@@ -24,12 +24,12 @@ Remove as much code from headers as possible (inline getters and setters in the 
 Order (separate blocks with a blank line):
 1. Header file
 2. Project files
-   a. globals.h
-   b. gameobject.h
-   c. components.h
-   d. application.h
-   e. modules.h
-   f. panels.h
+   1. globals.h
+   2. gameobject.h
+   3. components.h
+   4. application.h
+   5. modules.h
+   6. panels.h
 3. Library files
 4. Brofiler
 5. “Leaks.h” if in a .cpp file
