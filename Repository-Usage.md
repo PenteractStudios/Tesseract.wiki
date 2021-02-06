@@ -1,6 +1,7 @@
 # Initialize repository
 
 > git clone (repository)
+
 > git fetch
 
 # Start working on some feature/issue
