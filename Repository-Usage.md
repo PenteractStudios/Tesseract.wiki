@@ -12,6 +12,10 @@
 
 Commit how you would normally commit (GitKraken, Visual Studio...)
 
+> git commit -m "message"
+
+> git push
+
 # Finish working on a feature
 
 1. Create a pull request from the feature branch into develop
