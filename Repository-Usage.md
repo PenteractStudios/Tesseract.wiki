@@ -1,7 +1,5 @@
 # Gitflow
 
-We will be using a git extension called Gitflow. 
-
 ## Initialize repository
 
 > git clone (repository)
