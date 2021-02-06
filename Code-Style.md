@@ -1,20 +1,22 @@
 # Casing
 
-FileNames
-variableNames
-FunctionNames
-ClassNames
-memberNames
-MethodNames
+* FileNames
+* variableNames
+* FunctionNames
+* ClassNames
+* memberNames
+* MethodNames
 
 # Brackets
 
 Brackets in same line
+
 Never do one line if/if-else in new lines (you can do one-line ifs in the same line). 
 
 # Headers
 
 Remove as many imports as possible from headers. Move them to .cpp file if possible.
+
 Remove as much code from headers as possible (inline getters and setters in the .cpp).
 
 # Imports
@@ -48,10 +50,13 @@ Specific order:
 4. Class Members (variables)??
 
 Respect the order in the .h file inside the .cpp file too.
+
 Always use override when overriding base class methods.
+
 Always use virtual when a method is meant to be overridden.
 
 # Other
 
 Remember to specify destructors in base classes (or else it can cause undefined behavior).
+
 Use “class enum” instead of “enum” when possible.
