@@ -37,5 +37,5 @@ Always:
 * Remember to check the working branch before starting to work
 
 Never:
-* Work on the master or develop branches (locally or remote)
-* Merge into master or develop without an approved pull request
+* Work on the master or develop branches directly
+* Finish a feature without an approved pull request
