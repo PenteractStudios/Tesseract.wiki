@@ -33,10 +33,10 @@ Commit how you would normally commit (GitKraken, Visual Studio...)
 
 # Do's and Don'ts
 
-Always:
+Do:
 * Remember to check the working branch before starting to work
 * Merge the develop branch into your feature periodically to solve conflicts earlier
 
-Never:
+Don't:
 * Work on the master or develop branches directly
 * Finish a feature without an approved pull request
