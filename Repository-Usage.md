@@ -36,6 +36,7 @@ Commit how you would normally commit (GitKraken, Visual Studio...)
 Do:
 * Remember to check the working branch before starting to work
 * Merge the develop branch into your feature periodically to solve conflicts earlier
+* Always test after merging to check for issues
 
 Don't:
 * Work on the master or develop branches directly
