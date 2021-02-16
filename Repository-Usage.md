@@ -8,6 +8,8 @@
 
 > git flow init
 
+If you get asked any question, leave the answers blank (default).
+
 ## Start working on some feature/issue
 
 > git flow feature start (feature-branch)
