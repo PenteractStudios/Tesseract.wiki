@@ -4,7 +4,7 @@
 
 > git clone (repository)
 
-> git fetch
+> git flow init
 
 ## Start working on some feature/issue
 
