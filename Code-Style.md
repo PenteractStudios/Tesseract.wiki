@@ -55,6 +55,34 @@ Always use override when overriding base class methods.
 
 Always use virtual when a method is meant to be overridden.
 
+# Comments
+
+All functions and members in the .h files should be commented. _Exceptions: Constructor, Destructor, Getters & Setters._
+
+The comments must be a short and concise description on what the function does, or what is the member for. Explain when or why it is used if you see fit.
+
+Use comments to subdivide sections of the header. _Core functions, setters, getters, auxiliary funcs, etc..._
+
+Use Ctrl+K+D to tabulate the file correctly!!
+
+
+	// ------- Core Functions ------ //
+	virtual void Init();				// Initialises the Component attributes to default values. Called on owner->InitComponents().
+	virtual void Update();				// Updates the Component when the magic happens at each frame
+
+	// ---- Visibility Setters ----- //	**_do not comment!_**
+	void Enable();
+	void Disable();
+
+	// ---------- Getters ---------- //
+	ComponentType GetType() const;
+
+	private:
+	const char* objName = " ";			// This comment may be redundant, but for the sake of consistency and just in case, write it
+	ComponentType type = ComponentType::UNKNOWN;	// See ComponentType.h for a list of all available types.
+
+It is advised to write the comments as the last step before merging the branch, this way you don't loose time writing an explanation for a member or function that you might remove or change later on.
+
 # Other
 
 Remember to specify destructors in base classes (or else it can cause undefined behavior).
