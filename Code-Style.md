@@ -63,12 +63,14 @@ The comments must be a short and concise description on what the function does, 
 
 Use comments to subdivide sections of the header. _Core functions, setters, getters, auxiliary funcs, etc..._
 
+Use professional language. Dont break words, use punctuation and casing correctly.
+
 Use Ctrl+K+D to tabulate the file correctly!!
 
 
 	// ------- Core Functions ------ //
 	virtual void Init();				// Initialises the Component attributes to default values. Called on owner->InitComponents().
-	virtual void Update();				// Updates the Component when the magic happens at each frame
+	virtual void Update();				// Updates the Component when something special happens.
 
 	// ---- Visibility Setters ----- //	**_do not comment!_**
 	void Enable();
@@ -78,7 +80,7 @@ Use Ctrl+K+D to tabulate the file correctly!!
 	ComponentType GetType() const;
 
 	private:
-	const char* objName = " ";			// This comment may be redundant, but for the sake of consistency and just in case, write it
+	const char* objName = " ";			// This comment may be redundant, but for the sake of consistency and just in case, write it.
 	ComponentType type = ComponentType::UNKNOWN;	// See ComponentType.h for a list of all available types.
 
 It is advised to write the comments as the last step before merging the branch, this way you don't loose time writing an explanation for a member or function that you might remove or change later on.
