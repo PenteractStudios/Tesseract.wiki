@@ -78,7 +78,7 @@ Use Ctrl+K+D to tabulate the file correctly!!
 	void Enable();
 	void Disable();
 
-	// ---------- Getters ---------- //	<-- **_That is 40 char long_**
+	// ---------- Getters ---------- //	<-- **_That is 35 char long (+5 padding)_**
 	ComponentType GetType() const;
 
 	private:
