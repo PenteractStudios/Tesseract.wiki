@@ -78,7 +78,7 @@ Use Ctrl+K+D to tabulate the file correctly!!
 	void Enable();
 	void Disable();
 
-	// ---------- Getters ---------- //	<-- **_That is 35 char long (+5 padding)_**
+	// ---------- Getters ---------- //	<-- **_Keep the same width for all sections!_**
 	ComponentType GetType() const;
 
 	private:
