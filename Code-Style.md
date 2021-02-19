@@ -59,6 +59,8 @@ Always use virtual when a method is meant to be overridden.
 
 All functions and members in the .h files should be commented. _Exceptions: Constructor, Destructor, Getters & Setters._
 
+Functions that `override` should also not be commented to avoid self-repetition. They must be commented if they introduce a specific funtionality.
+
 The comments must be a short and concise description on what the function does, or what is the member for. Explain when or why it is used if you see fit.
 
 Use comments to subdivide sections of the header. _Core functions, setters, getters, auxiliary funcs, etc..._
