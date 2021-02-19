@@ -65,14 +65,16 @@ The comments must be a short and concise description on what the function does, 
 
 Use comments to subdivide sections of the header. _Core functions, setters, getters, auxiliary funcs, etc..._
 
+Reference members of the class as `'member'` and function calls as `function()` or `classObject->function()` if they come from another class.
+
 Use professional language. Dont break words, use punctuation and casing correctly.
 
 Use Ctrl+K+D to tabulate the file correctly!!
 
 
 	// ------- Core Functions ------ //
-	virtual void Init();				// Initialises the Component attributes to default values. Called on owner->InitComponents().
-	virtual void Update();				// Updates the Component when something special happens.
+	virtual void Init();				// Initialises the Component attributes to default values. Called on gameObject->InitComponents().
+	virtual void Update();				// Updates the Component when something special happens. Will do something if 'type' is not UNKOWN.
 
 	// ---- Visibility Setters ----- //	**_do not comment!_**
 	void Enable();
