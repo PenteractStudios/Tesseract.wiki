@@ -30,10 +30,7 @@ Commit how you would normally commit (GitKraken, Visual Studio...)
    3. Assign your lead as reviewer
    4. Wait for approval
    5. If it was denied, make the appropriate fixes and request a review again
-2. Merge locally:
-> git flow feature finish (feature-branch)
-3. Push develop branch:
-> git push
+2. Merge the branch remotely in GitHub
 
 # Do's and Don'ts
 
