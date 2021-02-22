@@ -1,4 +1,4 @@
-# Gitflow
+# Using Git
 
 ## Initialize repository
 
@@ -6,13 +6,23 @@
 
 > git fetch
 
+If you want to use Git Flow:
+
 > git flow init
 
 If you get asked any question, leave the answers blank (default).
 
 ## Start working on some feature/issue
 
+If using Git Flow:
+
 > git flow feature start (feature-branch)
+
+If not using Git Flow
+
+> git checkout develop
+> git pull
+> git checkout -b feature/(feature-branch)
 
 Branches should have the ClickUp task ID at the start (feature/CU-aaaaa-branch-name)
 
