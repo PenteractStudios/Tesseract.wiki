@@ -21,7 +21,9 @@ If using Git Flow:
 If not using Git Flow
 
 > git checkout develop
+
 > git pull
+
 > git checkout -b feature/(feature-branch)
 
 Branches should have the ClickUp task ID at the start (feature/CU-aaaaa-branch-name)
