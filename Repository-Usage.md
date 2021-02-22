@@ -14,6 +14,8 @@ If you get asked any question, leave the answers blank (default).
 
 > git flow feature start (feature-branch)
 
+Branches should have the ClickUp task ID at the start (feature/CU-aaaaa-branch-name)
+
 ## Commits and pushes
 
 Commit how you would normally commit (GitKraken, Visual Studio...)
