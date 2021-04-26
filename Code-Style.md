@@ -23,18 +23,12 @@ Remove as much code from headers as possible (inline getters and setters in the 
 
 Order (separate blocks with a blank line):
 1. Header file
-2. Project files
-   1. globals.h
-   2. gameobject.h
-   3. components.h
-   4. application.h
-   5. modules.h
-   6. panels.h
-3. Library files
+2. Project (internal) files
+3. Library (external) files
 4. Brofiler
-5. “Leaks.h” if in a .cpp file
+5. “Leaks.h” only if in a .cpp file
 
-Go as small as possible with imports. It’s better to use multiple imports of small files than a big import.
+Make sure to use as little imports as possible. It's important for compilation speed.
 
 # Classes
 
