@@ -28,6 +28,26 @@ Order (separate blocks with a blank line):
 4. Brofiler
 5. “Leaks.h” only if in a .cpp file
 
+```
+#include "ThisClass.h"
+
+#include "Globals.h"
+#include "Application.h"
+#include "GameObject.h"
+#include "Modules/AnyModule.h"
+#include "Components/AnyComponent.h"
+#include "Resources/AnyResource.h"
+#include "Utils/AnyUtils.h"
+
+#include "ExternalLibraryHeaders.h"
+#include <std/system classes>
+
+#include "Brofiler.h"
+
+#include "Utils/Leaks.h"
+```
+
+
 Make sure to use as little imports as possible. It's important for compilation speed.
 
 # Classes
