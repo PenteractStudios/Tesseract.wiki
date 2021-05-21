@@ -14,3 +14,6 @@
 * Fix all Leaks.
 * Create a scene and test the functionality in GAME. The scene loaded on execution is declared in ModuleScene (ln.97). Include any necessary Elements in the scene to see all the different new properties of your branch.
 * Include this scene or a prefab in the Pull Request.
+
+# ARTISTS
+* Test the assets in the engine and check its correct visualization.
