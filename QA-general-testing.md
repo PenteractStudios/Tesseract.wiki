@@ -18,3 +18,4 @@
 
 # ARTISTS
 * Test the assets in the engine and check its correct visualization.
+* Test engine performance when importing that asset, or multiple instances of it
