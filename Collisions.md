@@ -25,4 +25,5 @@ Each collider belongs to a layer group that specifies the groups it collides wit
 * **Bullet Enemy**: objects that will collide with *World Elements*, *Player* and *Everything* groups.
 * **World Elements**: objects that will collide with *World Elements*, *Player*, *Enemy*, *Bullet*, *Bullet Enemy* and *Everything* groups.
 * **Player**: objects that will collide with *Event trigger*, *World Elements*, *Bullet Enemy* and *Everything* groups.
+* **Skills**: objects that will collide with *Bullet Enemy*, *Enemy* and *Everything* groups.
 * **Everything**: collides with every other group.
