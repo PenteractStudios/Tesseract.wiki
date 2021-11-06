@@ -1,7 +1,7 @@
 # Loading scenes, models and textures
 
-- Drag the files inside the Panel Scene window and the files will be loaded in the Panel Project
-- You can also copy the files to the Assets folder and the Engine will import the files and show them in the Panel Project
+- Drag the files inside the Panel Scene window and the files will be loaded in the Project panel.
+- You can also copy the files to the Assets folder and the Engine will import the files and show them in the Project panel.
 
 # Menu items
 
@@ -97,4 +97,4 @@ Prints all logged information from the Engine.
 
 # Project panel
 
-A finder of the Assets folder to access all the imported files
+A finder of the Assets folder to access all the imported files.
